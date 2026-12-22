@@ -253,4 +253,5 @@ Feedstock Maintainers
 
 * [@ChrisBarker-NOAA](https://github.com/ChrisBarker-NOAA/)
 * [@daf](https://github.com/daf/)
+* [@jsmolic](https://github.com/jsmolic/)
 
