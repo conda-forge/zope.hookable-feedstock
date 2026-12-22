@@ -11,7 +11,7 @@ Summary: supports the efficient creation of “hookable” objects, which are ca
 
 Development: https://github.com/zopefoundation/zope.hookable
 
-Documentation: https://zopehookable.readthedocs.io
+Documentation: https://zopehookable.readthedocs.io/
 
 This package supports the efficient creation of “hookable” objects, which
 are callable objects that are meant to be optionally replaced.
@@ -19,7 +19,6 @@ The idea is that you create a function that does some default thing and make
 it hookable. Later, someone can modify what it does by calling its sethook
 method and changing its implementation. All users of the function, including
 those that imported it, will see the change.
-
 
 Current build status
 ====================
@@ -71,6 +70,13 @@ Current build status
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8754&branchName=main">
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/zope.hookable-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.14.____cp314" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_64_python3.15.____cp315</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8754&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/zope.hookable-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr>
@@ -247,4 +253,5 @@ Feedstock Maintainers
 
 * [@ChrisBarker-NOAA](https://github.com/ChrisBarker-NOAA/)
 * [@daf](https://github.com/daf/)
+* [@jsmolic](https://github.com/jsmolic/)
 
