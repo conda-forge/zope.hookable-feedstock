@@ -11,7 +11,7 @@ Summary: supports the efficient creation of “hookable” objects, which are ca
 
 Development: https://github.com/zopefoundation/zope.hookable
 
-Documentation: https://zopehookable.readthedocs.io
+Documentation: https://zopehookable.readthedocs.io/
 
 This package supports the efficient creation of “hookable” objects, which
 are callable objects that are meant to be optionally replaced.
@@ -19,7 +19,6 @@ The idea is that you create a function that does some default thing and make
 it hookable. Later, someone can modify what it does by calling its sethook
 method and changing its implementation. All users of the function, including
 those that imported it, will see the change.
-
 
 Current build status
 ====================
